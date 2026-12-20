@@ -1,68 +1,40 @@
-# Pandas Practice Repository
+# Pandas Practice
 
-A structured, hands-on learning repository documenting my journey of learning **Python Pandas** for Data Analysis.
-
-This repository contains practical exercises, code implementations, and examples covering essential Pandas operations using Jupyter Notebook.
-
-## About This Repository
-
-The objective of this repository is to strengthen my understanding of data manipulation, DataFrame operations, and data cleaning techniques through consistent hands-on practice.
+A structured, hands-on repository showcasing my learning and practical implementation of **Python Pandas** for data analysis.
 
 ## Learning Progress
 
 ### Day 01 – Pandas Basics & DataFrame Operations
+- Creating Series and DataFrames
+- Adding and inserting rows and columns
+- DataFrame manipulation
 
-- Creating Pandas Series
-- Creating DataFrames
-- Adding a Single Column
-- Adding Multiple Columns
-- Inserting Columns at Specific Positions
-- Adding a Single Row
-- Adding Multiple Rows
-- Inserting Rows at Specific Positions
+### Day 02 – Updating & Deleting Data
+- Updating rows and columns
+- Modifying values using conditions
+- Deleting rows and columns
 
-### Day 02 – Updating & Deleting DataFrame Data
+### Day 03 – Data Loading & Inspection
+- Importing CSV datasets
+- Exploring DataFrames
+- Identifying and handling missing values
+- Detecting and removing duplicates
+- Renaming and sorting data
 
-- Updating a Single Column
-- Updating Multiple Columns
-- Updating Column Name Case
-- Updating Row Values
-- Updating Rows and Columns Based on Conditions
-- Deleting a Single Row
-- Deleting a Column
-- Deleting Rows Based on Conditions
+## Tools & Technologies
+- Python
+- Pandas
+- Jupyter Notebook
+- Git & GitHub
 
-## Technologies & Tools
-
-- **Language:** Python
-- **Library:** Pandas
-- **Environment:** Jupyter Notebook
-- **Version Control:** Git & GitHub
-
-## Repository Structure
-
-```text
-Pandas-Practice/
-│
-├── README.md
-├── 01_Pandas_Basics_and_DataFrame.md
-└── 02_Pandas_Updating_and_Deleting_Data.md
-```
-
-## Learning Objectives
-
-- Develop practical skills in Pandas.
-- Understand DataFrame manipulation techniques.
-- Practice updating, inserting, and deleting data.
-- Build a strong foundation for real-world data analysis.
-- Maintain a consistent record of learning and progress.
-
-## Progress Tracking
-
-This repository will be updated regularly as I learn and practice new Pandas concepts.
-
-**Learning by Doing | Practicing Every Day | Growing as a Data Analyst**
+## Objectives
+- Develop practical data manipulation skills.
+- Understand data cleaning and preprocessing.
+- Strengthen analytical problem-solving.
+- Build a foundation for real-world data analysis.
 
 ---
 
-*Created and maintained as part of my Data Analytics learning journey.*
+**Learning by Doing | Building Skills Through Practice**
+
+Maintained as part of my Data Analytics learning journey.
