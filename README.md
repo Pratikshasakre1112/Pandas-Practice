@@ -21,6 +21,16 @@ A structured, hands-on repository showcasing my learning and practical implement
 - Detecting and removing duplicates
 - Renaming and sorting data
 
+### Day 04 – Data Selection using Pandas
+
+- Selecting rows using `loc[]` and `iloc[]`
+- Selecting specific columns
+- Selecting multiple rows and columns
+- Label-based and position-based indexing
+- Practicing DataFrame data selection
+
+**Key Learning:** Understanding how to extract specific data from DataFrames using Pandas.
+
 ## Tools & Technologies
 - Python
 - Pandas
