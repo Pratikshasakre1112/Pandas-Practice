@@ -29,6 +29,16 @@ A structured, hands-on repository showcasing my learning and practical implement
 - Label-based and position-based indexing
 - Practicing DataFrame data selection
 
+### Day 05 – Data Filtering using Pandas
+
+- Filtering rows using comparison operators
+- Applying single and multiple conditions
+- Using logical operators (`&`, `|`, `~`)
+- Filtering values using `isin()` and `between()`
+- Searching text using `str.contains()`
+
+**Key Learning:** Extracting relevant records from DataFrames using filtering conditions.
+
 **Key Learning:** Understanding how to extract specific data from DataFrames using Pandas.
 
 ## Tools & Technologies
