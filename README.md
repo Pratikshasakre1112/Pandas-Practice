@@ -29,6 +29,16 @@ A structured, hands-on repository showcasing my learning and practical implement
 - Label-based and position-based indexing
 - Practicing DataFrame data selection
 
+### Day 06 – Sorting and Ranking using Pandas
+
+- Sorting data using `sort_values()`
+- Arranging data in ascending and descending order
+- Sorting using multiple columns
+- Ranking values using `rank()`
+- Understanding ranking methods
+
+**Key Learning:** Organizing and ranking DataFrame records based on column values.
+
 ### Day 05 – Data Filtering using Pandas
 
 - Filtering rows using comparison operators
